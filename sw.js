@@ -1,19 +1,21 @@
 // 佐升後台 App — Service Worker（外殼快取，讓 App 秒開；有網路時背景更新）
 // ★ 這個檔由「轉佐升.py」產生：每次上線 CACHE 換新號碼，佐升自己的舊快取在啟用時清掉（同網域別的系統，例如九辰 App 的不碰）。
-const CACHE='zuosheng-app-v20';
+const CACHE='zuosheng-app-v21';
 // 手機 App 開起來要用到的每一個檔。樣式與程式的 ?v= 是檔案內容的指紋：內容一變、網址就變，不會新舊混用。
 const SHELL=[
   'app.html',
   'manifest.webmanifest',
   'icons/logo.png?v=2',
-  'app-static/style.css?v=e89f718e8d',
+  'app-static/style.css?v=c9ac2949a2',
   'app-static/core-early.js?v=98fce031d6',
-  'app-static/core.js?v=ab9595d3f6',
-  'app-static/ui.js?v=54c2d521a6',
+  'app-static/core.js?v=735b380f53',
+  'app-static/pad.js?v=1296af9cd7',
+  'app-static/ui.js?v=8e14f41d6b',
   'app-static/view-calendar.js?v=73a0939293',
   'app-static/view-sheets.js?v=8da1d18fa5',
   'app-static/view-forms.js?v=171ae3b332',
-  'app-static/view-pages.js?v=fe2554d9d8',
+  'app-static/view-board.js?v=942e6a79e0',
+  'app-static/view-pages.js?v=25ab905f09',
   'app-static/core-boot.js?v=398f79762b'
 ];
 
