@@ -1,6 +1,6 @@
 // 佐升後台 App — Service Worker（外殼快取，讓 App 秒開；有網路時背景更新）
 // ★ 這個檔由「轉佐升.py」產生：每次上線 CACHE 換新號碼，佐升自己的舊快取在啟用時清掉（同網域別的系統，例如九辰 App 的不碰）。
-const CACHE='zuosheng-app-v24';
+const CACHE='zuosheng-app-v25';
 // 手機 App 開起來要用到的每一個檔。樣式與程式的 ?v= 是檔案內容的指紋：內容一變、網址就變，不會新舊混用。
 const SHELL=[
   'app.html',
